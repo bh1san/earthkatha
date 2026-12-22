@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* ===== EarthKatha Brand Palette (strictly locked) ===== */
+  --color-ek-ink: #142B35;
+  --color-ek-red: #B94B3A;
+  --color-ek-cream: #F5F1E8;
+  --color-ek-gold: #D5B77A;
+  --color-ek-white: #FFFFFF;
+  --color-ek-text: #20282D;
+  --color-ek-muted: #6B7479;
+
+  /* Derived subtle editorial hairline & surface tones */
+  --color-ek-line: rgba(20, 43, 53, 0.14);
+  --color-ek-line-strong: rgba(20, 43, 53, 0.28);
+  --color-ek-surface-warm: #EDE7DA;
+
+  /* ===== Typography Stacks ===== */
+  --font-display: var(--font-playfair), "Playfair Display", Georgia, serif;
+  --font-sans: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif;
+  --font-np-display: var(--font-noto-serif-np), "Noto Serif Devanagari", serif;
+  --font-np-sans: var(--font-noto-sans-np), "Noto Sans Devanagari", system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+  --ek-header-height: 4.5rem;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  background-color: #F5F1E8;
+}
+
+body {
+  background-color: #F5F1E8;
+  color: #20282D;
+  font-family: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif;
+  overflow-x: clip;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Locale-aware typography rules */
+html[lang="np"] body,
+[data-locale="np"] {
+  font-family: var(--font-noto-sans-np), "Noto Sans Devanagari", system-ui, sans-serif;
+  line-height: 1.72;
+}
+
+html[lang="np"] .font-editorial,
+[data-locale="np"] .font-editorial,
+.font-np-display {
+  font-family: var(--font-noto-serif-np), "Noto Serif Devanagari", serif;
+  line-height: 1.38;
+  letter-spacing: 0;
+}
+
+.font-editorial {
+  font-family: var(--font-playfair), "Playfair Display", Georgia, serif;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+/* Editorial article reading measure */
+.editorial-prose {
+  max-width: 68ch;
+  font-size: clamp(1rem, 0.96rem + 0.25vw, 1.125rem);
+  line-height: 1.75;
+}
+
+/* Accessible focus indicators */
+:focus-visible {
+  outline: 2px solid #B94B3A;
+  outline-offset: 2px;
+}
+
+/* Editorial image protection */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Smooth reduced motion compliance */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Fluid masthead sizing */
+.text-fluid-hero {
+  font-size: clamp(2rem, 1.45rem + 2.4vw, 3.65rem);
+  line-height: 1.1;
+}
+
+.text-fluid-h2 {
+  font-size: clamp(1.5rem, 1.2rem + 1.1vw, 2.25rem);
+  line-height: 1.2;
+}
+
+.text-fluid-h3 {
+  font-size: clamp(1.15rem, 1.05rem + 0.45vw, 1.45rem);
+  line-height: 1.3;
+}

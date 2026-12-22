@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="EarthKatha Emblem">
+  <rect width="64" height="64" fill="#142B35"/>
+  <rect x="4" y="4" width="56" height="56" fill="none" stroke="#D5B77A" stroke-width="1" stroke-opacity="0.45"/>
+  <path d="M19 15h26v6.5H26.2v8.2h14.5v6H26.2v7.8H45V50H19V15z" fill="#F5F1E8"/>
+  <rect x="41.5" y="29.4" width="7" height="7" fill="#B94B3A"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 216 48" width="216" height="48" role="img" aria-label="earthkatha">
+  <rect x="0" y="6" width="36" height="36" fill="#F5F1E8"/>
+  <path d="M10.5 14h15v3.8H14.6v4.7h8.4v3.4h-8.4v4.3H25.5V34h-15V14z" fill="#142B35"/>
+  <rect x="23.2" y="22.1" width="4.2" height="4.2" fill="#B94B3A"/>
+  <text x="46" y="32" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-size="25" font-weight="700" letter-spacing="-0.6" fill="#F5F1E8">earthkatha</text>
+  <rect x="196" y="27.5" width="4.5" height="4.5" fill="#D5B77A"/>
+</svg>
