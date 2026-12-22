@@ -7,7 +7,11 @@ import { VideoShowcase } from "@/components/homepage/VideoShowcase";
 import { ArticleCard } from "@/components/news/ArticleCard";
 import { NewsletterBox } from "@/components/news/NewsletterBox";
 import { Container } from "@/components/ui/Container";
-import { Reveal } from "@/components/ui/MotionPrimitives";
+import {
+  Reveal,
+  RevealGroup,
+  RevealItem,
+} from "@/components/ui/MotionPrimitives";
 import {
   getAdPlacement,
   getArticlesByCategory,
@@ -84,17 +88,19 @@ export default async function LocaleHomePage({
         <Container size="wide">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
             {/* Primary Hero Story */}
-            <div className="lg:col-span-6 xl:col-span-6">
-              {heroPrimary && (
-                <ArticleCard
-                  article={heroPrimary}
-                  locale={locale}
-                  dict={dict.article}
-                  variant="hero"
-                  priority
-                />
-              )}
-            </div>
+<div className="lg:col-span-6 xl:col-span-6">
+  <Reveal delay={0.05}>
+    {heroPrimary && (
+      <ArticleCard
+        article={heroPrimary}
+        locale={locale}
+        dict={dict.article}
+        variant="hero"
+        priority
+      />
+    )}
+  </Reveal>
+</div>
 
             {/* Secondary Featured Stack */}
             <div className="lg:col-span-3 xl:col-span-3 flex flex-col gap-6 lg:border-x lg:border-ek-line lg:px-6">
@@ -147,19 +153,22 @@ export default async function LocaleHomePage({
                 viewAllLabel={dict.sections.viewAll}
                 accent="ink"
               />
-              <Reveal>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                  {latestGrid.map((art) => (
-                    <ArticleCard
-                      key={art.id}
-                      article={art}
-                      locale={locale}
-                      dict={dict.article}
-                      variant="grid"
-                    />
-                  ))}
-                </div>
-              </Reveal>
+              <RevealGroup
+  className="grid grid-cols-1 sm:grid-cols-2 gap-6"
+  delay={0.05}
+  stagger={0.1}
+>
+  {latestGrid.map((art) => (
+    <RevealItem key={art.id}>
+      <ArticleCard
+        article={art}
+        locale={locale}
+        dict={dict.article}
+        variant="grid"
+      />
+    </RevealItem>
+  ))}
+</RevealGroup>
             </div>
 
             <aside className="lg:col-span-4 flex flex-col gap-6">
