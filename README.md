@@ -7,8 +7,8 @@ A Nepal-rooted, globally focused bilingual (**English** & **Nepali**) digital ne
 
 ## Development Status
 
-- [x] **Phase 1**: Project foundation, branding & logo system, EN/NP typography, global design tokens, core UI primitives, responsive foundation
-- [ ] **Phase 2**: Public website, `[locale]` routing (`en`/`np`), homepage, category/article/video/gallery/search/info routes
+- [x] **Phase 1**: Project foundation, branding & logo system, EN/NP typography, global design tokens, core UI primitives, responsive foundation (preserved at `/design-system`)
+- [x] **Phase 2**: Public website demo, `[locale]` routing (`en`/`np`), breaking ticker, homepage, all 13 categories, bilingual article pages, video hub, photo gallery lightbox, search with filters, 8 institutional pages, sitemap & robots.txt
 - [ ] **Phase 3**: `/admin` newsroom CMS UI & bilingual rich-text editor
 - [ ] **Phase 4**: Supabase PostgreSQL schema, RLS, Auth & RBAC
 - [ ] **Phase 5**: Media Library, Cloudflare R2 storage & video integration
