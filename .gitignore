@@ -39,3 +39,7 @@ next-env.d.ts
 .vscode/*
 !.vscode/extensions.json
 .idea
+
+# All environment files and secrets
+.env*
+!.env.example
