@@ -10,7 +10,7 @@ A Nepal-rooted, globally focused bilingual (**English** & **Nepali**) digital ne
 - [x] **Phase 1**: Project foundation, branding & logo system, EN/NP typography, global design tokens, core UI primitives, responsive foundation (preserved at `/design-system`)
 - [x] **Phase 2**: Public website demo, `[locale]` routing (`en`/`np`), breaking ticker, homepage, all 13 categories, bilingual article pages, video hub, photo gallery lightbox, search with filters, 8 institutional pages, sitemap & robots.txt
 - [x] **Phase 3**: `/admin` newsroom CMS UI, all 21 sidebar destinations, Recharts dashboard & analytics, bilingual TipTap rich-text editor with autosave & public-parity preview modal
-- [ ] **Phase 4**: Supabase PostgreSQL schema, RLS, Auth & RBAC
+- [x] **Phase 4**: Supabase PostgreSQL 17-table schema & migrations (`0001_initial_schema.sql`, `0002_rls_policies.sql`, `seed.sql`), SSR/browser/admin clients, RBAC guards, `/admin/login`, middleware auth hook, and `/api/health`
 - [ ] **Phase 5**: Media Library, Cloudflare R2 storage & video integration
 - [ ] **Phase 6**: AdSense manager, Sponsored Content & analytics
 - [ ] **Phase 7**: SEO, Google News sitemap, performance, accessibility & security hardening
